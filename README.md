@@ -27,6 +27,7 @@ npx skills add ayoubben18/skills --skill challenge-tests
 npx skills add ayoubben18/skills --skill issue-to-pr
 npx skills add ayoubben18/skills --skill ticket-walkthrough
 npx skills add ayoubben18/skills --skill adopt-or-build
+npx skills add ayoubben18/skills --skill communicate
 
 # install everything, for every agent, no prompts
 npx skills add ayoubben18/skills --all
@@ -46,3 +47,4 @@ Update later with `npx skills update`. Or copy a skill folder into `~/.claude/sk
 | [issue-to-pr](skills/issue-to-pr) | Take an issue or idea from root cause to a green, reviewed PR, merged on approval. |
 | [ticket-walkthrough](skills/ticket-walkthrough) | Walk a newcomer through a ticket in unfamiliar code, then coach them while they build it. |
 | [adopt-or-build](skills/adopt-or-build) | Find healthy open-source libraries for each piece of a feature, or decide to build it. |
+| [communicate](skills/communicate) | Talk to the user like a person: point first, one idea at a time, then stop and let them steer. |
