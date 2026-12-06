@@ -28,6 +28,7 @@ npx skills add ayoubben18/skills --skill issue-to-pr
 npx skills add ayoubben18/skills --skill ticket-walkthrough
 npx skills add ayoubben18/skills --skill adopt-or-build
 npx skills add ayoubben18/skills --skill communicate
+npx skills add ayoubben18/skills --skill video-craft
 
 # ultra-proto needs its three dependencies installed alongside it
 npx skills add ayoubben18/skills --skill ultra-proto --skill prototype --skill mobile-native --skill frontend-design
@@ -51,6 +52,7 @@ Update later with `npx skills update`. Or copy a skill folder into `~/.claude/sk
 | [ticket-walkthrough](skills/ticket-walkthrough) | Walk a newcomer through a ticket in unfamiliar code, then coach them while they build it. |
 | [adopt-or-build](skills/adopt-or-build) | Find healthy open-source libraries for each piece of a feature, or decide to build it. |
 | [communicate](skills/communicate) | Talk to the user like a person: point first, one idea at a time, then stop and let them steer. |
+| [video-craft](skills/video-craft) | Make product and launch videos feel human-paced and premium: learn the product, agree on the scenes first, then pacing, voice, music and picture rules. |
 | [ultra-proto](skills/ultra-proto) | Three high-effort subagents each build a plain-HTML prototype of a UI piece in the project's theme and app shell, behind a picker. Needs `prototype`, `mobile-native` and `frontend-design`. |
 | [prototype](skills/prototype) | Build several genuinely different versions of a UI piece behind a live picker. By [Emil Kowalski](https://github.com/emilkowalski/skill), MIT. |
 | [mobile-native](skills/mobile-native) | CSS and meta-tag fixes that make a web app feel native on a phone. By [Emil Kowalski](https://github.com/emilkowalski/skill), MIT. |
